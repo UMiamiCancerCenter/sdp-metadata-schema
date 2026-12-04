@@ -1,6 +1,6 @@
 {
   "title": "Dataset",
-  "version": "0.1.58",
+  "version": "0.1.59",
   "type": "object",
   "properties": {
     "name": {
@@ -63,7 +63,8 @@
           "Cell Line",
           "Primary Cell",
           "Tumor Sample",
-          "Tissue"
+          "Tissue",
+          "Other"
         ]
       },
       "uniqueItems": true,

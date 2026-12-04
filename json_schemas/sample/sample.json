@@ -540,6 +540,40 @@
       "title": "Expression Vector",
       "type": "object"
     },
+    "otherModelSystem": {
+      "properties": {
+        "role": {
+          "const": "Model System",
+          "default": "Model System",
+          "format": "hidden",
+          "type": "string"
+        },
+        "entity": {
+          "const": "Other",
+          "default": "Other",
+          "format": "hidden",
+          "type": "string"
+        },
+        "otherName": {
+          "description": "Name of the model system.",
+          "title": "Name",
+          "type": "string"
+        },
+        "otherDescription": {
+          "description": "Describe the model system and how it was prepared.",
+          "title": "Description",
+          "type": "string"
+        }
+      },
+      "required": [
+        "otherName"
+      ],
+      "title": "Other",
+      "type": "object",
+      "x-context-only": [
+        "Other"
+      ]
+    },
     "primaryCell": {
       "properties": {
         "role": {
@@ -989,6 +1023,9 @@
         },
         {
           "$ref": "#/$defs/tissue"
+        },
+        {
+          "$ref": "#/$defs/otherModelSystem"
         }
       ],
       "title": "Model System",
@@ -1030,5 +1067,5 @@
   ],
   "title": "Sample",
   "type": "object",
-  "version": "0.1.55"
+  "version": "0.1.59"
 }
