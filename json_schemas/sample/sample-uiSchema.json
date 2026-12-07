@@ -17,6 +17,15 @@
             "name": "cellLineLabBatchLabel"
           }
         }
+      },
+      "primaryCellDonorInformation": {
+        "ui:field": "OptionalObjectField"
+      },
+      "tumorSampleDonorInformation": {
+        "ui:field": "OptionalObjectField"
+      },
+      "tissueDonorInformation": {
+        "ui:field": "OptionalObjectField"
       }
     },
     "perturbation": {
