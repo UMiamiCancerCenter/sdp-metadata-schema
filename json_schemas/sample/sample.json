@@ -540,6 +540,23 @@
       "title": "Expression Vector",
       "type": "object"
     },
+    "organismEnum": {
+      "enum": [
+        "Human",
+        "Mouse",
+        "Monkey",
+        "Rat",
+        "Dog",
+        "Cat",
+        "Horse",
+        "Pig",
+        "Macaque",
+        "Rhesus Macaque",
+        "Coral"
+      ],
+      "title": "organismEnum",
+      "type": "string"
+    },
     "otherModelSystem": {
       "properties": {
         "role": {
@@ -1010,6 +1027,16 @@
       "title": "Sample Description",
       "type": "string"
     },
+    "species": {
+      "description": "Scientific name of the species from which the sample material was derived (e.g. Homo sapiens).",
+      "title": "Species",
+      "type": "string"
+    },
+    "organism": {
+      "$ref": "#/$defs/organismEnum",
+      "description": "Common name of the species from which the sample material was derived (e.g. Human).",
+      "title": "Organism"
+    },
     "experimentalSystem": {
       "anyOf": [
         {
@@ -1067,5 +1094,5 @@
   ],
   "title": "Sample",
   "type": "object",
-  "version": "0.1.59"
+  "version": "0.1.60"
 }

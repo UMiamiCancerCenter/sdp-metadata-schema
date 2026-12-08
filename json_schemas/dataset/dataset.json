@@ -1,6 +1,6 @@
 {
   "title": "Dataset",
-  "version": "0.1.59",
+  "version": "0.1.60",
   "type": "object",
   "properties": {
     "name": {
@@ -72,14 +72,33 @@
     },
     "species": {
       "type": "string",
-      "description": "Scientific name of species from which experimental systems are derived.",
+      "description": "Scientific name of the species from which experimental systems are derived (e.g. Homo sapiens).",
       "title": "Species"
+    },
+    "organism": {
+      "type": "string",
+      "title": "Organism",
+      "description": "Common name of the species from which experimental systems are derived (e.g. Human).",
+      "enum": [
+        "Human",
+        "Mouse",
+        "Monkey",
+        "Rat",
+        "Dog",
+        "Cat",
+        "Horse",
+        "Pig",
+        "Macaque",
+        "Rhesus Macaque",
+        "Coral"
+      ]
     }
   },
   "required": [
     "name",
     "scope",
     "assay",
-    "experimentalSystems"
+    "experimentalSystems",
+    "organism"
   ]
 }
